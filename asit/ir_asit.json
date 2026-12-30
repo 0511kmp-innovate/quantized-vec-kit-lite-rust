@@ -1,0 +1,16 @@
+{
+  "asitVersion": "0.8",
+  "permanentId": "014-scalar-quantized-int8-vector-index",
+  "repoNumber": 14,
+  "stack": "rust",
+  "edition": "lite",
+  "pipelineStages": [
+    "Vector validation",
+    "quantizer",
+    "storage/index",
+    "search API"
+  ],
+  "verificationStrategy": "Recall/error tests; persistence compatibility; latency benchmarks",
+  "dagAcyclic": true,
+  "invariant": "IncorrectReuse == 0"
+}
